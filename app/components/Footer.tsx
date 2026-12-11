@@ -33,40 +33,30 @@ export default function Footer() {
             <div className="text-xs font-semibold uppercase tracking-[0.16em] text-white/50">
               Contact
             </div>
-            <ul className="mt-4 space-y-3 text-sm">
-              <li>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="mt-4 inline-block text-[15px] text-white/90 underline-offset-4 transition-colors hover:text-white hover:underline"
+            >
+              {CONTACT_EMAIL}
+            </a>
+
+            {/* Social links: icon only, the standard footer pattern */}
+            {LINKEDIN_URL && (
+              <div className="mt-6 flex items-center gap-4">
                 <a
-                  href={`mailto:${CONTACT_EMAIL}`}
-                  className="group inline-flex items-center gap-3 text-white/85 transition-colors hover:text-white"
+                  href={LINKEDIN_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Aicarus on LinkedIn (opens in a new tab)"
+                  title="LinkedIn"
+                  className="text-white/80 transition-colors hover:text-white"
                 >
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 transition-colors group-hover:border-[var(--aicarus-blue)] group-hover:bg-[var(--aicarus-blue)]">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden>
-                      <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.8" />
-                      <path d="M4 7l8 6 8-6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </span>
-                  {CONTACT_EMAIL}
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+                    <path d="M20.45 2H3.55C2.7 2 2 2.7 2 3.55v16.9C2 21.3 2.7 22 3.55 22h16.9c.85 0 1.55-.7 1.55-1.55V3.55C22 2.7 21.3 2 20.45 2zM8.34 19.04H5.37V9.5h2.97v9.54zM6.85 8.2a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44zm12.2 10.84h-2.96v-4.64c0-1.1-.02-2.53-1.54-2.53-1.55 0-1.78 1.2-1.78 2.45v4.72H9.8V9.5h2.84v1.3h.04c.4-.75 1.37-1.54 2.81-1.54 3 0 3.56 1.98 3.56 4.55v5.23z" />
+                  </svg>
                 </a>
-              </li>
-              {LINKEDIN_URL && (
-                <li>
-                  <a
-                    href={LINKEDIN_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Aicarus on LinkedIn (opens in a new tab)"
-                    className="group inline-flex items-center gap-3 text-white/85 transition-colors hover:text-white"
-                  >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 transition-colors group-hover:border-[var(--aicarus-blue)] group-hover:bg-[var(--aicarus-blue)]">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
-                        <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.5-2.25 3.1V21H9z" />
-                      </svg>
-                    </span>
-                    LinkedIn
-                  </a>
-                </li>
-              )}
-            </ul>
+              </div>
+            )}
           </div>
         </div>
 
