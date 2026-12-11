@@ -2,8 +2,8 @@ import Link from "next/link";
 import { wordmarkFont } from "@/lib/fonts";
 
 const CONTACT_EMAIL = "emily.meden@gmail.com";
-// Paste the full LinkedIn profile URL here; the LinkedIn link shows only when set.
-const LINKEDIN_URL = "";
+// Aicarus company page; the LinkedIn link shows only when this is set.
+const LINKEDIN_URL = "https://www.linkedin.com/company/aicarus-co/";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -39,7 +39,7 @@ export default function Footer() {
                   href={`mailto:${CONTACT_EMAIL}`}
                   className="group inline-flex items-center gap-3 text-white/85 transition-colors hover:text-white"
                 >
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 transition-colors group-hover:border-[var(--aicarus-blue)]">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 transition-colors group-hover:border-[var(--aicarus-blue)] group-hover:bg-[var(--aicarus-blue)]">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden>
                       <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.8" />
                       <path d="M4 7l8 6 8-6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
@@ -56,12 +56,12 @@ export default function Footer() {
                     rel="noopener noreferrer"
                     className="group inline-flex items-center gap-3 text-white/85 transition-colors hover:text-white"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 transition-colors group-hover:border-[var(--aicarus-blue)]">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 transition-colors group-hover:border-[var(--aicarus-blue)] group-hover:bg-[var(--aicarus-blue)]">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
                         <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.5-2.25 3.1V21H9z" />
                       </svg>
                     </span>
-                    LinkedIn
+                    Aicarus on LinkedIn
                   </a>
                 </li>
               )}
