@@ -54,6 +54,7 @@ export default function Footer() {
                     href={LINKEDIN_URL}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="Aicarus on LinkedIn (opens in a new tab)"
                     className="group inline-flex items-center gap-3 text-white/85 transition-colors hover:text-white"
                   >
                     <span className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 transition-colors group-hover:border-[var(--aicarus-blue)] group-hover:bg-[var(--aicarus-blue)]">
@@ -61,7 +62,7 @@ export default function Footer() {
                         <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.5-2.25 3.1V21H9z" />
                       </svg>
                     </span>
-                    Aicarus on LinkedIn
+                    LinkedIn
                   </a>
                 </li>
               )}
